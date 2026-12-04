@@ -1,0 +1,46 @@
+{
+    "sama": {
+        "password": "teacher2017",
+        "role": "admin",
+        "balance": 0.0,
+        "my_games": []
+    },
+    "nuray": {
+        "password": "nuray123",
+        "role": "user",
+        "balance": 50.0,
+        "my_games": []
+    },
+    "aylin": {
+        "password": "aylin123",
+        "role": "user",
+        "balance": 500.0,
+        "my_games": [
+            "Counter Strike 2"
+        ]
+    },
+    "sadiq": {
+        "password": "sadiq123",
+        "role": "user",
+        "balance": 0.0,
+        "my_games": []
+    },
+    "nigar": {
+        "password": "123456",
+        "role": "user",
+        "balance": 0.0,
+        "my_games": [
+            "Counter Strike 2",
+            "Dead By Daylight"
+        ]
+    },
+    "tunar": {
+        "password": "123456",
+        "role": "user",
+        "balance": 440.01,
+        "my_games": [
+            "Counter Strike 2",
+            "Mortal Kombat 11"
+        ]
+    }
+}
